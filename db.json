@@ -1,0 +1,15 @@
+{
+  "meta": {
+    "title": "Static JSON Server IN GitHub Pages",
+    "version": "1.0.0"
+  },
+
+  "about": {
+    "brand": ".bx",
+    "author": "Bia Maxine",
+    "office": "Dev FullStack & UX Designer",
+    "slogan": "Para uma experiência completa",
+    "profile": "https://drive.google.com/file/d/14Nwd8Vwr3QjooS1fPeQNvytc0wxm0k7j/view?usp=drive_link",
+    "curriculum": "https://drive.google.com/file/d/1nP-9xmE4r_Cc5R4RwCMFJfoUURHrzcor/view?usp=drive_link"
+  }
+}
